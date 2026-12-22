@@ -1,0 +1,20 @@
+name: Build RoyaleTracker IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+
+    steps:
+      - name: Descargar proyecto
+        uses: actions/checkout@v4
+
+      - name: Buscar archivos del proyecto
+        run: ls -la
+
+      - name: Preparar compilación
+        run: |
+          echo "Proyecto descargado correctamente"
+          echo "Revisando archivos para compilar"
